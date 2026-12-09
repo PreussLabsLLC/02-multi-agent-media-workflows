@@ -1,0 +1,8 @@
+Inspect ./judge-fixtures/02-first-image.png
+
+Does the image contain people, faces,
+readable text, or logos?
+
+Return a JSON object containing:
+verdict: PASS or FAIL
+reason: explanation

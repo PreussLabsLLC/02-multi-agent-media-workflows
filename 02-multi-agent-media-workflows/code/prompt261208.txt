@@ -1,0 +1,65 @@
+# AI-Studio: Fully Local M6 Media Generation
+
+## Objective
+
+Make the DataTalksClub Production AI Agents for Media Generation coursework fully executable on the Mac mini M6 with 32 GB unified memory.
+
+Starting Thursday, the RTX 3090 workstation will not be accessible. All inference, image generation, judging, and video generation must work on the M6.
+
+## Reference assignment
+
+https://github.com/DataTalksClub/production-ai-agents-for-media-generation/blob/main/cohorts/2026/homework/02-multi-agent-media-workflows/homework.md
+
+Inspect the assignment and its associated notebooks and utilities before making changes.
+
+## Current status
+
+- Existing `local_serverless.py` emulates Nebius endpoints and Jobs.
+- Existing `local_agent_utils.py` provides local Pydantic AI inference.
+- SANA image generation works on the M6 using PyTorch/MPS.
+- Wan 2.2 TI2V 5B has successfully generated video on the M6.
+- Ollama provides an OpenAI-compatible inference endpoint.
+- GPT-OSS 20B is available as the media agent.
+- Qwen3-VL has passed an initial visual judging test.
+- Hugging Face cache: `/Volumes/BadSea/HuggingFace`.
+- Local workstation cost assumption: $0.97/hour.
+
+## Implementation requirements
+
+1. Inspect existing source files and preserve working functionality.
+2. Centralize local model names, URLs, paths, backend selection, and cost assumptions.
+3. Extend `local_agent_utils.py` with an Ollama-backed multimodal judge using Pydantic AI and structured output.
+4. Preserve the homework's original judge prompts, schemas, fixtures, and evaluation logic.
+5. Adapt Homework 2 notebooks to use local infrastructure with minimal modifications.
+6. Complete local batch image Job support, including state polling, busy status, errors, runtime, and cost accounting.
+7. Implement unified memory resource management. Only one memory-intensive inference stage should execute at a time.
+8. Unload Ollama models before starting diffusion workers. Release diffusion worker memory before resuming agent inference.
+9. Preserve existing Wan/MPS functionality as the video fallback.
+10. Add configurable lightweight video generation profiles.
+11. Investigate LTX-2.x MLX Q4 as an optional image-to-video backend, but do not make it a prerequisite for completing Homework 2.
+12. Avoid dependencies on Nebius, S3, Docker, or the remote RTX 3090 when running in local mode.
+
+## Testing
+
+- Verify the agent can invoke local tools.
+- Verify the image judge using the assignment's fixtures.
+- Test structured judge responses and repeated evaluations.
+- Test batch image generation and cost accounting.
+- Test the review/retry loop.
+- Confirm that rejected keyframes cannot trigger video generation.
+- Generate a short video from an approved keyframe.
+- Test the complete workflow without external network access after downloading all dependencies.
+
+## Deliverables
+
+- Working local Homework 2 notebooks.
+- Updated local compatibility modules.
+- Startup and shutdown scripts.
+- Configurable model and generation profiles.
+- A smoke-test script.
+- A README documenting setup, execution, memory management, and known limitations.
+- A report comparing local behavior with the original Nebius workflow.
+
+Do not fabricate homework results or assume local model outputs will match the original cloud models.
+
+Prioritize a reliable, working M6-only setup over performance optimization. Make incremental changes and test each stage before proceeding.

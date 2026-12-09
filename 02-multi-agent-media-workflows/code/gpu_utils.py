@@ -52,7 +52,7 @@ def add_cost(item: str, seconds: float, usd_per_hour: float, gen_s: float | None
     )
 
 
-def print_costs() -> None:
+def print_costs(*, local: bool = False) -> None:
     """One line per GPU use: how long it ran, how that splits, and what it cost.
 
     start + load is the VM start, the image pull and the model load: paid once per GPU start
@@ -73,6 +73,10 @@ def print_costs() -> None:
         )
     print(f"{'total':<{w}}  {'':>10}  {'':>15}  {'':>13}  {sum(c['usd'] for c in costs):>7.3f}")
     print()
+    if local:
+        print("start + load: model preparation and service overhead outside generation.")
+        print("USD is estimated local hardware allocation based on active service time.")
+        return
     print("start + load: VM start, image pull and model load, paid once per GPU start.")
     print("generation: making the images. An Endpoint only knows its total time.")
     print("USD is an estimate: GPU time x the price you set, GPU only. A Job that didn't complete")
