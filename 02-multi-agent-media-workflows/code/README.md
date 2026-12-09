@@ -117,3 +117,6 @@ sandbox-exec -f /tmp/ai-studio-loopback.sb "$AI_STUDIO_PYTHON" -u smoke-local.py
 ```
 
 Fixture verdicts and tool calls can differ from the cloud workflow. The gate trusts the validated judge verdict, so a false PASS can still yield a clip. Video profiles trade length and resolution for memory headroom. The LTX-2.3 MLX Q4 investigation is in [report.md](report.md).
+
+This is part of the course: https://github.com/DataTalksClub/production-ai-agents-for-media-generation/tree/main
+@DataTalksClub @Nebius
