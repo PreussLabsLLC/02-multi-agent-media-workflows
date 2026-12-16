@@ -1,12 +1,5 @@
 ---
-video_url: ""
-code:
-  - label: An image judge, a review gate in code, and the review-and-retry loop (notebook)
-    path: code/04-judge-loop.ipynb
-  - label: The model and its fallbacks, one model without them, the tool-call logger and the image gallery
-    path: code/agent_utils.py
-  - label: The prepared keyframes and the clip that the generation tools replay
-    path: assets/judge-fixtures/
+video_url: "https://drive.google.com/file/d/1-lB3_eA2q7o0_AW2USHK48DRrpjzJPCO/view?usp=drive_link"
 prev_url: 03-gpu-tools.md
 next_url: ../03-batch-media-generation-at-scale/01-batch-jobs.md
 ---
@@ -38,14 +31,28 @@ You need 2.2 and 2.3 done: `NEBIUS_API_KEY` in `.env`, and [`agent_utils.py`](co
 
 Download the notebook and the fixtures: three Module 1 images and one clip. Keep their file names: the notebook finds them by name.
 
+In Git Bash on Windows or a terminal on macOS or Linux:
+
 ```bash
 BASE=https://raw.githubusercontent.com/DataTalksClub/production-ai-agents-for-media-generation/main/02-multi-agent-media-workflows
-wget $BASE/code/04-judge-loop.ipynb
-wget -P judge-fixtures \
-  $BASE/assets/judge-fixtures/02-first-image.png \
-  $BASE/assets/judge-fixtures/2b_gift_under_stars.webp \
-  $BASE/assets/judge-fixtures/h100_k01_illustration.png \
-  $BASE/assets/judge-fixtures/h100_k01_clip.mp4
+curl -fLO "$BASE/code/04-judge-loop.ipynb"
+mkdir -p judge-fixtures
+curl -fL -o judge-fixtures/02-first-image.png "$BASE/assets/judge-fixtures/02-first-image.png"
+curl -fL -o judge-fixtures/2b_gift_under_stars.webp "$BASE/assets/judge-fixtures/2b_gift_under_stars.webp"
+curl -fL -o judge-fixtures/h100_k01_illustration.png "$BASE/assets/judge-fixtures/h100_k01_illustration.png"
+curl -fL -o judge-fixtures/h100_k01_clip.mp4 "$BASE/assets/judge-fixtures/h100_k01_clip.mp4"
+```
+
+In Windows PowerShell:
+
+```powershell
+$base = 'https://raw.githubusercontent.com/DataTalksClub/production-ai-agents-for-media-generation/main/02-multi-agent-media-workflows'
+curl.exe -fLO "$base/code/04-judge-loop.ipynb"
+New-Item -ItemType Directory -Force judge-fixtures | Out-Null
+curl.exe -fL -o judge-fixtures/02-first-image.png "$base/assets/judge-fixtures/02-first-image.png"
+curl.exe -fL -o judge-fixtures/2b_gift_under_stars.webp "$base/assets/judge-fixtures/2b_gift_under_stars.webp"
+curl.exe -fL -o judge-fixtures/h100_k01_illustration.png "$base/assets/judge-fixtures/h100_k01_illustration.png"
+curl.exe -fL -o judge-fixtures/h100_k01_clip.mp4 "$base/assets/judge-fixtures/h100_k01_clip.mp4"
 ```
 
 In the course repository, the notebook finds [`assets/judge-fixtures/`](assets/judge-fixtures/) by itself.
