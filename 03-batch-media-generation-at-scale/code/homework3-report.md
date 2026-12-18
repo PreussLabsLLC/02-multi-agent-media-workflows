@@ -1,5 +1,7 @@
 # Homework 3 — Running the card factory locally
 
+@DataTalksClub @Nebius adaptation to local generation on 32 GB Mac Mini M6.
+
 Our Apple Silicon run `factory01-sana-deferred` generated **200 of 200 illustrations** and recovered from a simulated Nebius Spot interruption without redrawing a saved image. Review reached **133 of 200** before the three-hour active-time limit stopped the run with `job_timeout`. The [latest summary.json](summary.json) is a snapshot of the live run from December 18, 2026.
 
 ## What we changed
