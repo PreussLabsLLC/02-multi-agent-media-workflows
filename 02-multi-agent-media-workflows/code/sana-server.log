@@ -1,0 +1,136 @@
+W1201 12:59:42.724000 66929 site-packages/torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+INFO:     Started server process [66929]
+INFO:     Waiting for application startup.
+Loading SANA...
+Loading pipeline components...:   0%|          | 0/5 [00:00<?, ?it/s]
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s][A
+Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  3.88it/s][ALoading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  6.09it/s]
+Loading pipeline components...:  40%|████      | 2/5 [00:00<00:00,  5.87it/s]Loading pipeline components...:  60%|██████    | 3/5 [00:00<00:00,  4.26it/s]
+Loading weights:   0%|          | 0/288 [00:00<?, ?it/s][A
+Loading weights:   0%|          | 1/288 [00:19<1:33:26, 19.54s/it][A
+Loading weights:  28%|██▊       | 80/288 [00:20<00:37,  5.51it/s] [A
+Loading weights:  32%|███▏      | 91/288 [00:20<00:30,  6.43it/s][A
+Loading weights:  34%|███▍      | 98/288 [00:20<00:26,  7.17it/s][ALoading weights: 100%|██████████| 288/288 [00:20<00:00, 13.83it/s]
+Loading pipeline components...: 100%|██████████| 5/5 [00:21<00:00,  5.82s/it]Loading pipeline components...: 100%|██████████| 5/5 [00:21<00:00,  4.34s/it]
+Model loaded in 22.3s
+MPS: 8.54 GiB allocated, 9.51 GiB driver
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8001 (Press CTRL+C to quit)
+INFO:     192.168.37.223:61296 - "GET /health HTTP/1.1" 200 OK
+Generating 1024x1024 image
+Prompt: A small robot sitting at a computer desk
+  0%|          | 0/20 [00:00<?, ?it/s]  5%|▌         | 1/20 [00:00<00:14,  1.28it/s] 25%|██▌       | 5/20 [00:01<00:03,  4.05it/s] 30%|███       | 6/20 [00:02<00:05,  2.75it/s] 35%|███▌      | 7/20 [00:02<00:05,  2.18it/s] 40%|████      | 8/20 [00:03<00:06,  1.86it/s] 45%|████▌     | 9/20 [00:04<00:06,  1.68it/s] 50%|█████     | 10/20 [00:05<00:06,  1.57it/s] 55%|█████▌    | 11/20 [00:05<00:06,  1.50it/s] 60%|██████    | 12/20 [00:06<00:05,  1.45it/s] 65%|██████▌   | 13/20 [00:07<00:04,  1.42it/s] 70%|███████   | 14/20 [00:08<00:04,  1.39it/s] 75%|███████▌  | 15/20 [00:08<00:03,  1.38it/s] 80%|████████  | 16/20 [00:09<00:02,  1.37it/s] 85%|████████▌ | 17/20 [00:10<00:02,  1.36it/s] 90%|█████████ | 18/20 [00:11<00:01,  1.35it/s] 95%|█████████▌| 19/20 [00:11<00:00,  1.35it/s]100%|██████████| 20/20 [00:12<00:00,  1.34it/s]100%|██████████| 20/20 [00:12<00:00,  1.59it/s]
+Image generated in 16.73s
+MPS: 8.54 GiB allocated, 13.74 GiB driver
+INFO:     192.168.37.223:61298 - "POST /v1/images/generations HTTP/1.1" 200 OK
+Generating 1024x1024 image
+Prompt: A cute small robot sitting at a computer desk
+  0%|          | 0/20 [00:00<?, ?it/s]  5%|▌         | 1/20 [00:00<00:14,  1.33it/s] 25%|██▌       | 5/20 [00:01<00:03,  4.14it/s] 30%|███       | 6/20 [00:02<00:05,  2.78it/s] 35%|███▌      | 7/20 [00:02<00:05,  2.20it/s] 40%|████      | 8/20 [00:03<00:06,  1.88it/s] 45%|████▌     | 9/20 [00:04<00:06,  1.69it/s] 50%|█████     | 10/20 [00:05<00:06,  1.58it/s] 55%|█████▌    | 11/20 [00:05<00:05,  1.50it/s] 60%|██████    | 12/20 [00:06<00:05,  1.45it/s] 65%|██████▌   | 13/20 [00:07<00:04,  1.42it/s] 70%|███████   | 14/20 [00:08<00:04,  1.39it/s] 75%|███████▌  | 15/20 [00:08<00:03,  1.38it/s] 80%|████████  | 16/20 [00:09<00:02,  1.37it/s] 85%|████████▌ | 17/20 [00:10<00:02,  1.36it/s] 90%|█████████ | 18/20 [00:11<00:01,  1.35it/s] 95%|█████████▌| 19/20 [00:11<00:00,  1.35it/s]100%|██████████| 20/20 [00:12<00:00,  1.35it/s]100%|██████████| 20/20 [00:12<00:00,  1.59it/s]
+Image generated in 16.53s
+MPS: 8.54 GiB allocated, 13.74 GiB driver
+INFO:     192.168.37.223:61313 - "POST /v1/images/generations HTTP/1.1" 200 OK
+INFO:     192.168.37.223:61373 - "GET /health HTTP/1.1" 200 OK
+Generating 1024x1024 image
+Prompt: a desk lamp, a person working from home, dusk
+  0%|          | 0/20 [00:00<?, ?it/s]  5%|▌         | 1/20 [00:00<00:14,  1.33it/s] 25%|██▌       | 5/20 [00:01<00:03,  4.11it/s] 30%|███       | 6/20 [00:02<00:05,  2.75it/s] 35%|███▌      | 7/20 [00:02<00:05,  2.17it/s] 40%|████      | 8/20 [00:03<00:06,  1.86it/s] 45%|████▌     | 9/20 [00:04<00:06,  1.68it/s] 50%|█████     | 10/20 [00:05<00:06,  1.57it/s] 55%|█████▌    | 11/20 [00:05<00:06,  1.50it/s] 60%|██████    | 12/20 [00:06<00:05,  1.45it/s] 65%|██████▌   | 13/20 [00:07<00:04,  1.41it/s] 70%|███████   | 14/20 [00:08<00:04,  1.39it/s] 75%|███████▌  | 15/20 [00:08<00:03,  1.37it/s] 80%|████████  | 16/20 [00:09<00:02,  1.36it/s] 85%|████████▌ | 17/20 [00:10<00:02,  1.35it/s] 90%|█████████ | 18/20 [00:11<00:01,  1.35it/s] 95%|█████████▌| 19/20 [00:11<00:00,  1.34it/s]100%|██████████| 20/20 [00:12<00:00,  1.34it/s]100%|██████████| 20/20 [00:12<00:00,  1.58it/s]
+Image generated in 16.66s
+MPS: 8.54 GiB allocated, 13.74 GiB driver
+INFO:     192.168.37.223:61399 - "POST /v1/images/generations HTTP/1.1" 200 OK
+INFO:     192.168.37.223:64813 - "GET /health HTTP/1.1" 200 OK
+INFO:     192.168.37.223:64926 - "GET /health HTTP/1.1" 200 OK
+Generating 640x480 image
+Prompt: a desk lamp, a person working from home, dusk
+  0%|          | 0/20 [00:00<?, ?it/s]  5%|▌         | 1/20 [00:01<00:24,  1.27s/it] 25%|██▌       | 5/20 [00:01<00:04,  3.23it/s] 30%|███       | 6/20 [00:02<00:05,  2.51it/s] 35%|███▌      | 7/20 [00:03<00:06,  2.12it/s] 40%|████      | 8/20 [00:03<00:06,  1.88it/s] 45%|████▌     | 9/20 [00:04<00:06,  1.74it/s] 50%|█████     | 10/20 [00:05<00:06,  1.64it/s] 55%|█████▌    | 11/20 [00:06<00:05,  1.58it/s] 60%|██████    | 12/20 [00:06<00:05,  1.54it/s] 65%|██████▌   | 13/20 [00:07<00:04,  1.51it/s] 70%|███████   | 14/20 [00:08<00:04,  1.49it/s] 75%|███████▌  | 15/20 [00:08<00:03,  1.47it/s] 80%|████████  | 16/20 [00:09<00:02,  1.46it/s] 85%|████████▌ | 17/20 [00:10<00:02,  1.46it/s] 90%|█████████ | 18/20 [00:10<00:01,  1.45it/s] 95%|█████████▌| 19/20 [00:11<00:00,  1.45it/s]100%|██████████| 20/20 [00:12<00:00,  1.44it/s]100%|██████████| 20/20 [00:12<00:00,  1.63it/s]
+Image generated in 16.01s
+MPS: 8.54 GiB allocated, 13.90 GiB driver
+INFO:     192.168.37.223:64933 - "POST /v1/images/generations HTTP/1.1" 200 OK
+Generating 1024x768 image
+Prompt: a desk lamp, a person working from home, dusk
+  0%|          | 0/20 [00:00<?, ?it/s]  5%|▌         | 1/20 [00:00<00:13,  1.44it/s] 25%|██▌       | 5/20 [00:01<00:03,  4.45it/s] 30%|███       | 6/20 [00:01<00:04,  2.99it/s] 35%|███▌      | 7/20 [00:02<00:05,  2.36it/s] 40%|████      | 8/20 [00:03<00:05,  2.02it/s] 45%|████▌     | 9/20 [00:04<00:06,  1.82it/s] 50%|█████     | 10/20 [00:04<00:05,  1.69it/s] 55%|█████▌    | 11/20 [00:05<00:05,  1.61it/s] 60%|██████    | 12/20 [00:06<00:05,  1.56it/s] 65%|██████▌   | 13/20 [00:06<00:04,  1.52it/s] 70%|███████   | 14/20 [00:07<00:04,  1.50it/s] 75%|███████▌  | 15/20 [00:08<00:03,  1.48it/s] 80%|████████  | 16/20 [00:08<00:02,  1.47it/s] 85%|████████▌ | 17/20 [00:09<00:02,  1.46it/s] 90%|█████████ | 18/20 [00:10<00:01,  1.45it/s] 95%|█████████▌| 19/20 [00:10<00:00,  1.45it/s]100%|██████████| 20/20 [00:11<00:00,  1.45it/s]100%|██████████| 20/20 [00:11<00:00,  1.71it/s]
+Image generated in 15.45s
+MPS: 8.54 GiB allocated, 13.90 GiB driver
+INFO:     192.168.37.223:64961 - "POST /v1/images/generations HTTP/1.1" 200 OK
+INFO:     192.168.37.223:50443 - "GET /health HTTP/1.1" 200 OK
+Generating 1024x576 image
+Prompt: Emma's Christmas card. Emma, 7, wished for a telescope. Show the telescope, glowing softly, on snow under a starry night sky, with a small decorated Christmas tree, wrapped presents and twinkling lights, in a whimsical children's-book style. No people, no faces, no text, no logos.
+  0%|          | 0/20 [00:00<?, ?it/s]  5%|▌         | 1/20 [00:09<02:55,  9.26s/it] 25%|██▌       | 5/20 [00:09<00:22,  1.53s/it] 30%|███       | 6/20 [00:10<00:18,  1.34s/it] 35%|███▌      | 7/20 [00:11<00:15,  1.19s/it] 40%|████      | 8/20 [00:12<00:12,  1.07s/it] 45%|████▌     | 9/20 [00:12<00:10,  1.02it/s] 50%|█████     | 10/20 [00:13<00:09,  1.10it/s] 55%|█████▌    | 11/20 [00:14<00:07,  1.16it/s] 60%|██████    | 12/20 [00:15<00:06,  1.21it/s] 65%|██████▌   | 13/20 [00:15<00:05,  1.25it/s] 70%|███████   | 14/20 [00:16<00:04,  1.28it/s] 75%|███████▌  | 15/20 [00:17<00:03,  1.31it/s] 80%|████████  | 16/20 [00:18<00:03,  1.32it/s] 85%|████████▌ | 17/20 [00:18<00:02,  1.34it/s] 90%|█████████ | 18/20 [00:19<00:01,  1.34it/s] 95%|█████████▌| 19/20 [00:20<00:00,  1.35it/s]100%|██████████| 20/20 [00:20<00:00,  1.36it/s]100%|██████████| 20/20 [00:20<00:00,  1.05s/it]
+Image generated in 37.19s
+MPS: 8.54 GiB allocated, 14.98 GiB driver
+INFO:     192.168.37.223:50448 - "POST /v1/images/generations HTTP/1.1" 200 OK
+INFO:     192.168.37.223:50603 - "GET /health HTTP/1.1" 200 OK
+Generating 1024x576 image
+Prompt: A whimsical children's book illustration of a telescope glowing softly on snow under a starry night sky, a small decorated Christmas tree, wrapped presents and twinkling lights in a snowy setting. No people, no faces, no text, no logos.
+  0%|          | 0/20 [00:00<?, ?it/s]  5%|▌         | 1/20 [00:05<01:39,  5.21s/it] 25%|██▌       | 5/20 [00:05<00:14,  1.07it/s] 30%|███       | 6/20 [00:06<00:12,  1.12it/s] 35%|███▌      | 7/20 [00:07<00:11,  1.17it/s] 40%|████      | 8/20 [00:08<00:09,  1.22it/s] 45%|████▌     | 9/20 [00:08<00:08,  1.26it/s] 50%|█████     | 10/20 [00:09<00:07,  1.29it/s] 55%|█████▌    | 11/20 [00:10<00:06,  1.31it/s] 60%|██████    | 12/20 [00:11<00:06,  1.33it/s] 65%|██████▌   | 13/20 [00:11<00:05,  1.34it/s] 70%|███████   | 14/20 [00:12<00:04,  1.35it/s] 75%|███████▌  | 15/20 [00:13<00:03,  1.35it/s] 80%|████████  | 16/20 [00:14<00:02,  1.36it/s] 85%|████████▌ | 17/20 [00:14<00:02,  1.36it/s] 90%|█████████ | 18/20 [00:15<00:01,  1.36it/s] 95%|█████████▌| 19/20 [00:16<00:00,  1.36it/s]100%|██████████| 20/20 [00:16<00:00,  1.37it/s]100%|██████████| 20/20 [00:16<00:00,  1.18it/s]
+Image generated in 35.98s
+MPS: 8.54 GiB allocated, 14.98 GiB driver
+INFO:     192.168.37.223:50608 - "POST /v1/images/generations HTTP/1.1" 200 OK
+INFO:     192.168.37.223:57685 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     192.168.37.223:57838 - "GET /health HTTP/1.1" 200 OK
+INFO:     192.168.37.223:58944 - "GET /health HTTP/1.1" 200 OK
+INFO:     192.168.37.223:58958 - "GET /health HTTP/1.1" 200 OK
+INFO:     192.168.37.223:59013 - "GET /health HTTP/1.1" 200 OK
+INFO:     192.168.37.223:59027 - "GET /health HTTP/1.1" 200 OK
+INFO:     192.168.37.223:59028 - "GET /health HTTP/1.1" 200 OK
+INFO:     192.168.37.223:59032 - "GET /health HTTP/1.1" 200 OK
+INFO:     192.168.37.223:59212 - "GET /health HTTP/1.1" 200 OK
+INFO:     192.168.37.223:59213 - "GET /health HTTP/1.1" 200 OK
+INFO:     192.168.37.223:59238 - "GET /health HTTP/1.1" 200 OK
+INFO:     192.168.37.223:59239 - "GET /health HTTP/1.1" 200 OK
+INFO:     192.168.37.223:59967 - "GET /health HTTP/1.1" 200 OK
+Generating 832x480 image
+Prompt: A whimsical children's book illustration of a glowing telescope on snow under a starry night sky, with a small decorated Christmas tree, wrapped presents and twinkling lights. No people, no faces, no text, no logos.
+  0%|          | 0/20 [00:00<?, ?it/s]  5%|▌         | 1/20 [00:13<04:21, 13.77s/it] 25%|██▌       | 5/20 [00:14<00:33,  2.21s/it] 30%|███       | 6/20 [00:15<00:26,  1.86s/it] 35%|███▌      | 7/20 [00:15<00:20,  1.58s/it] 40%|████      | 8/20 [00:16<00:16,  1.36s/it] 45%|████▌     | 9/20 [00:17<00:13,  1.19s/it] 50%|█████     | 10/20 [00:18<00:10,  1.06s/it] 55%|█████▌    | 11/20 [00:18<00:08,  1.03it/s] 60%|██████    | 12/20 [00:19<00:07,  1.11it/s] 65%|██████▌   | 13/20 [00:20<00:05,  1.17it/s] 70%|███████   | 14/20 [00:21<00:04,  1.23it/s] 75%|███████▌  | 15/20 [00:21<00:03,  1.26it/s] 80%|████████  | 16/20 [00:22<00:03,  1.29it/s] 85%|████████▌ | 17/20 [00:23<00:02,  1.31it/s] 90%|█████████ | 18/20 [00:24<00:01,  1.33it/s] 95%|█████████▌| 19/20 [00:24<00:00,  1.34it/s]100%|██████████| 20/20 [00:25<00:00,  1.35it/s]100%|██████████| 20/20 [00:25<00:00,  1.28s/it]
+Image generated in 55.55s
+MPS: 8.54 GiB allocated, 14.98 GiB driver
+INFO:     192.168.37.223:59972 - "POST /v1/images/generations HTTP/1.1" 200 OK
+INFO:     192.168.37.223:59979 - "GET /health HTTP/1.1" 200 OK
+INFO:     192.168.37.223:61093 - "GET /health HTTP/1.1" 200 OK
+INFO:     192.168.37.223:61094 - "GET /health HTTP/1.1" 200 OK
+INFO:     192.168.37.223:61439 - "GET /health HTTP/1.1" 200 OK
+Generating 832x480 image
+Prompt: A whimsical children's-book style illustration of a telescope glowing softly on a snowy hill under a starry night sky, with a small decorated Christmas tree, wrapped presents, and twinkling lights. No people, no faces, no text, no logos.
+  0%|          | 0/20 [00:00<?, ?it/s]  5%|▌         | 1/20 [00:08<02:47,  8.84s/it] 25%|██▌       | 5/20 [00:09<00:22,  1.47s/it] 30%|███       | 6/20 [00:10<00:18,  1.30s/it] 35%|███▌      | 7/20 [00:11<00:15,  1.16s/it] 40%|████      | 8/20 [00:11<00:12,  1.05s/it] 45%|████▌     | 9/20 [00:12<00:10,  1.04it/s] 50%|█████     | 10/20 [00:13<00:08,  1.11it/s] 55%|█████▌    | 11/20 [00:13<00:07,  1.18it/s] 60%|██████    | 12/20 [00:14<00:06,  1.22it/s] 65%|██████▌   | 13/20 [00:15<00:05,  1.26it/s] 70%|███████   | 14/20 [00:16<00:04,  1.29it/s] 75%|███████▌  | 15/20 [00:16<00:03,  1.31it/s] 80%|████████  | 16/20 [00:17<00:03,  1.32it/s] 85%|████████▌ | 17/20 [00:18<00:02,  1.33it/s] 90%|█████████ | 18/20 [00:19<00:01,  1.34it/s] 95%|█████████▌| 19/20 [00:19<00:00,  1.35it/s]100%|██████████| 20/20 [00:20<00:00,  1.35it/s]100%|██████████| 20/20 [00:20<00:00,  1.03s/it]
+Image generated in 50.81s
+MPS: 8.54 GiB allocated, 14.99 GiB driver
+INFO:     192.168.37.223:61444 - "POST /v1/images/generations HTTP/1.1" 200 OK
+INFO:     192.168.37.223:61461 - "GET /health HTTP/1.1" 200 OK
+INFO:     192.168.37.223:64150 - "GET /health HTTP/1.1" 200 OK
+Generating 832x480 image
+Prompt: Emma's Christmas card. Emma, 7, wished for a telescope. Show the telescope, glowing softly, on snow under a starry night sky, with a small decorated Christmas tree, wrapped presents and twinkling lights, in a whimsical children's-book style. No people, no faces, no text, no logos.
+  0%|          | 0/20 [00:00<?, ?it/s]  5%|▌         | 1/20 [00:10<03:18, 10.47s/it] 20%|██        | 4/20 [00:10<00:32,  2.01s/it] 35%|███▌      | 7/20 [00:12<00:17,  1.31s/it] 45%|████▌     | 9/20 [00:14<00:12,  1.12s/it] 50%|█████     | 10/20 [00:14<00:10,  1.05s/it] 55%|█████▌    | 11/20 [00:15<00:08,  1.02it/s] 60%|██████    | 12/20 [00:16<00:07,  1.08it/s] 65%|██████▌   | 13/20 [00:17<00:06,  1.14it/s] 70%|███████   | 14/20 [00:17<00:05,  1.19it/s] 75%|███████▌  | 15/20 [00:18<00:04,  1.23it/s] 80%|████████  | 16/20 [00:19<00:03,  1.26it/s] 85%|████████▌ | 17/20 [00:20<00:02,  1.29it/s] 90%|█████████ | 18/20 [00:20<00:01,  1.30it/s] 95%|█████████▌| 19/20 [00:21<00:00,  1.32it/s]100%|██████████| 20/20 [00:22<00:00,  1.33it/s]100%|██████████| 20/20 [00:22<00:00,  1.12s/it]
+Image generated in 60.03s
+MPS: 8.54 GiB allocated, 14.99 GiB driver
+INFO:     192.168.37.223:64155 - "POST /v1/images/generations HTTP/1.1" 200 OK
+INFO:     192.168.37.223:64188 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64603 - "GET /health HTTP/1.1" 200 OK
+INFO:     192.168.37.223:51002 - "GET /health HTTP/1.1" 200 OK
+INFO:     192.168.37.223:51003 - "GET /status HTTP/1.1" 404 Not Found
+Generating 1024x1024 image
+Prompt: A cute small robot sitting at a computer desk
+  0%|          | 0/20 [00:00<?, ?it/s]  5%|▌         | 1/20 [00:02<00:41,  2.20s/it] 25%|██▌       | 5/20 [00:02<00:06,  2.18it/s] 30%|███       | 6/20 [00:03<00:07,  1.91it/s] 35%|███▌      | 7/20 [00:04<00:07,  1.74it/s] 40%|████      | 8/20 [00:05<00:07,  1.62it/s] 45%|████▌     | 9/20 [00:05<00:07,  1.54it/s] 50%|█████     | 10/20 [00:06<00:06,  1.49it/s] 55%|█████▌    | 11/20 [00:07<00:06,  1.45it/s] 60%|██████    | 12/20 [00:07<00:05,  1.43it/s] 65%|██████▌   | 13/20 [00:08<00:04,  1.41it/s] 70%|███████   | 14/20 [00:09<00:04,  1.40it/s] 75%|███████▌  | 15/20 [00:10<00:03,  1.39it/s] 80%|████████  | 16/20 [00:10<00:02,  1.38it/s] 85%|████████▌ | 17/20 [00:11<00:02,  1.38it/s] 90%|█████████ | 18/20 [00:12<00:01,  1.37it/s] 95%|█████████▌| 19/20 [00:13<00:00,  1.37it/s]100%|██████████| 20/20 [00:13<00:00,  1.37it/s]100%|██████████| 20/20 [00:13<00:00,  1.45it/s]
+Image generated in 35.29s
+MPS: 8.54 GiB allocated, 14.99 GiB driver
+INFO:     192.168.37.223:59689 - "POST /v1/images/generations HTTP/1.1" 200 OK
+INFO:     192.168.37.223:59751 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     192.168.37.223:59752 - "GET /health HTTP/1.1" 200 OK
+INFO:     192.168.37.223:60124 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     192.168.37.223:60125 - "GET /health HTTP/1.1" 200 OK
+Generating 832x480 image
+Prompt: A whimsical children's-book style scene of a snowy night sky with a softly glowing telescope on snow, a small decorated Christmas tree, wrapped presents and twinkling lights. No people, faces, text, or logos.
+  0%|          | 0/20 [00:00<?, ?it/s]  5%|▌         | 1/20 [00:10<03:13, 10.18s/it] 25%|██▌       | 5/20 [00:10<00:24,  1.66s/it] 30%|███       | 6/20 [00:11<00:20,  1.45s/it] 35%|███▌      | 7/20 [00:12<00:16,  1.27s/it] 40%|████      | 8/20 [00:13<00:13,  1.13s/it] 45%|████▌     | 9/20 [00:13<00:11,  1.02s/it] 50%|█████     | 10/20 [00:14<00:09,  1.06it/s] 55%|█████▌    | 11/20 [00:15<00:07,  1.13it/s] 60%|██████    | 12/20 [00:16<00:06,  1.19it/s] 65%|██████▌   | 13/20 [00:16<00:05,  1.24it/s] 70%|███████   | 14/20 [00:17<00:04,  1.27it/s] 75%|███████▌  | 15/20 [00:18<00:03,  1.30it/s] 80%|████████  | 16/20 [00:18<00:03,  1.32it/s] 85%|████████▌ | 17/20 [00:19<00:02,  1.33it/s] 90%|█████████ | 18/20 [00:20<00:01,  1.34it/s] 95%|█████████▌| 19/20 [00:21<00:00,  1.35it/s]100%|██████████| 20/20 [00:21<00:00,  1.35it/s]100%|██████████| 20/20 [00:21<00:00,  1.09s/it]
+Image generated in 40.62s
+MPS: 8.54 GiB allocated, 14.99 GiB driver
+INFO:     192.168.37.223:60130 - "POST /v1/images/generations HTTP/1.1" 200 OK
+INFO:     192.168.37.223:60184 - "POST /ai/v1/jobs HTTP/1.1" 404 Not Found
+INFO:     192.168.37.22:51545 - "GET /ai/v1/jobs HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     192.168.37.223:60280 - "GET /health HTTP/1.1" 200 OK
+INFO:     192.168.37.223:60281 - "GET /status HTTP/1.1" 404 Not Found
+INFO:     192.168.37.223:60282 - "POST /ai/v1/jobs HTTP/1.1" 404 Not Found
+INFO:     192.168.37.223:60302 - "GET /health HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [66929]
+/Volumes/Patriot/Users/peter/Downloads/anaconda3/envs/ai-studio/lib/python3.12/multiprocessing/resource_tracker.py:279: UserWarning: resource_tracker: There appear to be 1 leaked semaphore objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '

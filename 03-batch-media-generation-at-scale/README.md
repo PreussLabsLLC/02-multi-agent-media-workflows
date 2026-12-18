@@ -20,7 +20,7 @@ The lessons build on the CLI and bucket from [1.4](../01-consistent-media-genera
 
 ## Run locally on Apple Silicon
 
-Start with the [local setup and recovery checks](LOCAL.md). The [four local lessons](code/nb-local-lessons.ipynb) and [200-order homework](code/nb-local-homework.ipynb) default to mock execution. Live local runs use the cached SANA model, one MPS worker and the Module 2 Ollama judge.
+Start with the [local setup and recovery checks](LOCAL.md). The [four local lessons](code/nb-local-lessons.ipynb) default to mock execution. The [200-order homework](code/nb-local-homework.ipynb) opens in live mode with deferred reviews. Set `LIVE = False` before running it for a mock rehearsal. Live local runs use the cached SANA model, one MPS worker and the Module 2 Ollama judge.
 
 ## Run from your own Nebius account
 

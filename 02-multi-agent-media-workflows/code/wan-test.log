@@ -1,0 +1,53 @@
+W1201 12:31:55.076000 66429 site-packages/torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading WAN 2.2 TI2V 5B...
+Loading pipeline components...:   0%|          | 0/5 [00:00<?, ?it/s]
+Loading weights:   0%|          | 0/242 [00:00<?, ?it/s][A
+Loading weights:   5%|▍         | 12/242 [00:00<00:02, 106.66it/s][A
+Loading weights:  10%|█         | 25/242 [00:00<00:02, 84.66it/s] [A
+Loading weights:  17%|█▋        | 42/242 [00:00<00:02, 97.85it/s][A
+Loading weights:  22%|██▏       | 54/242 [00:00<00:01, 101.65it/s][A
+Loading weights:  27%|██▋       | 65/242 [00:00<00:01, 96.45it/s] [A
+Loading weights:  36%|███▌      | 87/242 [00:00<00:01, 104.15it/s][A
+Loading weights:  42%|████▏     | 102/242 [00:00<00:01, 107.47it/s][A
+Loading weights:  48%|████▊     | 115/242 [00:01<00:01, 105.68it/s][A
+Loading weights:  52%|█████▏    | 126/242 [00:01<00:01, 99.88it/s] [A
+Loading weights:  59%|█████▉    | 143/242 [00:01<00:01, 97.61it/s][A
+Loading weights:  64%|██████▍   | 156/242 [00:01<00:00, 101.52it/s][ALoading weights: 100%|██████████| 242/242 [00:01<00:00, 156.31it/s]
+Loading pipeline components...:  20%|██        | 1/5 [00:01<00:06,  1.66s/it]Loading pipeline components...:  60%|██████    | 3/5 [00:02<00:01,  1.60it/s]
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s][A
+Loading checkpoint shards:  20%|██        | 1/5 [00:49<03:17, 49.35s/it][A
+Loading checkpoint shards:  40%|████      | 2/5 [01:39<02:28, 49.60s/it][A
+Loading checkpoint shards:  60%|██████    | 3/5 [02:36<01:46, 53.00s/it][A
+Loading checkpoint shards:  80%|████████  | 4/5 [03:37<00:56, 56.46s/it][A
+Loading checkpoint shards: 100%|██████████| 5/5 [03:43<00:00, 38.15s/it][ALoading checkpoint shards: 100%|██████████| 5/5 [03:43<00:00, 44.72s/it]
+Loading pipeline components...:  80%|████████  | 4/5 [03:45<01:17, 77.80s/it]The config attributes {'clip_output': False} were passed to AutoencoderKLWan, but are not expected and will be ignored. Please verify your config.json configuration file.
+Loading pipeline components...: 100%|██████████| 5/5 [04:22<00:00, 64.11s/it]Loading pipeline components...: 100%|██████████| 5/5 [04:22<00:00, 52.45s/it]
+Model loaded in 347.1s
+MPS: 21.25 GiB allocated, 21.98 GiB driver
+Generating video...
+  0%|          | 0/20 [00:00<?, ?it/s]Step  1/20 (  5.0%) elapsed=7.3s ETA=138.6s | MPS: 21.26 GiB allocated, 23.03 GiB driver
+  5%|▌         | 1/20 [00:03<00:58,  3.08s/it]Step  2/20 ( 10.0%) elapsed=9.5s ETA=85.7s | MPS: 21.27 GiB allocated, 23.03 GiB driver
+ 10%|█         | 2/20 [00:05<00:46,  2.58s/it]Step  3/20 ( 15.0%) elapsed=12.2s ETA=69.3s | MPS: 21.27 GiB allocated, 23.03 GiB driver
+ 15%|█▌        | 3/20 [00:08<00:44,  2.64s/it]Step  4/20 ( 20.0%) elapsed=14.5s ETA=57.9s | MPS: 21.27 GiB allocated, 23.02 GiB driver
+ 20%|██        | 4/20 [00:10<00:39,  2.49s/it]Step  5/20 ( 25.0%) elapsed=16.7s ETA=50.1s | MPS: 21.27 GiB allocated, 23.02 GiB driver
+ 25%|██▌       | 5/20 [00:12<00:35,  2.39s/it]Step  6/20 ( 30.0%) elapsed=18.9s ETA=44.2s | MPS: 21.27 GiB allocated, 23.02 GiB driver
+ 30%|███       | 6/20 [00:14<00:32,  2.34s/it]Step  7/20 ( 35.0%) elapsed=21.2s ETA=39.3s | MPS: 21.27 GiB allocated, 23.02 GiB driver
+ 35%|███▌      | 7/20 [00:16<00:29,  2.30s/it]Step  8/20 ( 40.0%) elapsed=23.4s ETA=35.1s | MPS: 21.27 GiB allocated, 23.02 GiB driver
+ 40%|████      | 8/20 [00:19<00:27,  2.28s/it]Step  9/20 ( 45.0%) elapsed=25.6s ETA=31.3s | MPS: 21.27 GiB allocated, 23.02 GiB driver
+ 45%|████▌     | 9/20 [00:21<00:24,  2.26s/it]Step 10/20 ( 50.0%) elapsed=27.8s ETA=27.8s | MPS: 21.27 GiB allocated, 23.02 GiB driver
+ 50%|█████     | 10/20 [00:23<00:22,  2.25s/it]Step 11/20 ( 55.0%) elapsed=30.1s ETA=24.6s | MPS: 21.27 GiB allocated, 23.02 GiB driver
+ 55%|█████▌    | 11/20 [00:25<00:20,  2.24s/it]Step 12/20 ( 60.0%) elapsed=32.3s ETA=21.5s | MPS: 21.27 GiB allocated, 23.02 GiB driver
+ 60%|██████    | 12/20 [00:28<00:17,  2.24s/it]Step 13/20 ( 65.0%) elapsed=34.5s ETA=18.6s | MPS: 21.27 GiB allocated, 23.02 GiB driver
+ 65%|██████▌   | 13/20 [00:30<00:15,  2.23s/it]Step 14/20 ( 70.0%) elapsed=36.7s ETA=15.7s | MPS: 21.27 GiB allocated, 23.02 GiB driver
+ 70%|███████   | 14/20 [00:32<00:13,  2.23s/it]Step 15/20 ( 75.0%) elapsed=39.0s ETA=13.0s | MPS: 21.27 GiB allocated, 23.02 GiB driver
+ 75%|███████▌  | 15/20 [00:34<00:11,  2.23s/it]Step 16/20 ( 80.0%) elapsed=41.2s ETA=10.3s | MPS: 21.27 GiB allocated, 23.02 GiB driver
+ 80%|████████  | 16/20 [00:36<00:08,  2.23s/it]Step 17/20 ( 85.0%) elapsed=43.4s ETA=7.7s | MPS: 21.27 GiB allocated, 23.02 GiB driver
+ 85%|████████▌ | 17/20 [00:39<00:06,  2.23s/it]Step 18/20 ( 90.0%) elapsed=45.7s ETA=5.1s | MPS: 21.27 GiB allocated, 23.02 GiB driver
+ 90%|█████████ | 18/20 [00:41<00:04,  2.23s/it]Step 19/20 ( 95.0%) elapsed=47.9s ETA=2.5s | MPS: 21.27 GiB allocated, 23.02 GiB driver
+ 95%|█████████▌| 19/20 [00:43<00:02,  2.23s/it]Step 20/20 (100.0%) elapsed=50.1s ETA=0.0s | MPS: 21.27 GiB allocated, 23.02 GiB driver
+100%|██████████| 20/20 [00:45<00:00,  2.23s/it]100%|██████████| 20/20 [00:45<00:00,  2.29s/it]
+Generation completed in 75.0s
+MPS: 21.25 GiB allocated, 24.07 GiB driver
+Encoding MP4...
+Encoding completed in 1.0s
+Saved wan-m6-test.mp4

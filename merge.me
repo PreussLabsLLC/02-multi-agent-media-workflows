@@ -1,0 +1,26 @@
+We are currently merging the latest upstream DataTalksClub production-ai-agents-for-media-generation repository into our customized local main branch.
+
+The merge has two conflicts:
+
+- 02-multi-agent-media-workflows/code/03-gpu-tools.ipynb
+- 02-multi-agent-media-workflows/code/04-judge-loop.ipynb
+
+Please resolve these conflicts semantically at the Jupyter notebook cell level.
+
+Use `git show :1:<path>`, `git show :2:<path>` and `git show :3:<path>` to inspect the common ancestor, our local version and the incoming upstream version.
+
+Requirements:
+
+- Preserve our local media generation infrastructure and notebook adaptations.
+- Preserve local_serverless.py, local_agent_utils.py, SANA/MPS and WAN server integration, local LLM configuration and judge workflows.
+- Incorporate relevant upstream improvements without reverting our execution backend to Nebius.
+- Review the automatically merged pyproject.toml for dependency compatibility.
+- Validate the resulting notebooks using nbformat.
+- Check for stale imports, undefined variables and remaining conflict markers.
+- Do not execute expensive media generation cells.
+- Do not modify unrelated files.
+- Do not commit or push yet.
+
+Report which upstream changes were incorporated, which local changes were preserved, and any remaining compatibility concerns.
+
+For context, our latest M6 benchmark demonstrated sustained SANA image generation at 16.27 seconds per image over 25 images. We intend to implement Module 3 entirely locally, with persistent batch workers, checkpointing and preemption recovery.

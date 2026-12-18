@@ -54,7 +54,7 @@ The controller writes immutable order inputs and a queue to `code/runs/local/<ru
 
 The homework notebook preserves all 200 original orders from `examples/mediafactory/data/kids.csv`. It adds watercolor Christmas prompts, wishes and greetings in `orders.csv`, validates them with Module 1 and writes each `card.json`. Check the generated text and choose an acceptance threshold suited to your brief before a live run. The 50% example is a starting point for a pilot, not a course requirement.
 
-The default supervised path releases SANA after each 25-order shard and reviews the available images before proceeding. Lesson 3.4 uses five-order shards. Set `SUPERVISED = False` in the homework notebook to keep the worker warm across the entire queue and evaluate afterwards. In that mode the acceptance floor applies only at the end. Switch `LIVE` on only for an intentional production run.
+The optional supervised path releases SANA after each 25-order shard and reviews the available images before proceeding. Lesson 3.4 uses five-order shards. Set `SUPERVISED = False` in the homework notebook to keep the worker warm across the entire queue and evaluate afterwards. In that mode the acceptance floor applies only at the end. The homework opens with `LIVE = True` and `SUPERVISED = False`. Set `LIVE = False` for a mock rehearsal.
 
 At 207.21 seconds per load and 16.27 seconds per image, 200 images with one interruption project to about 61 minutes with deferred reviews or 85 minutes with eight supervised shards. Both figures exclude review time. Measure the judge separately before choosing limits. The deadline, budget and acceptance floor are independent stop conditions.
 
