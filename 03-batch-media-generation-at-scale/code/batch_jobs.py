@@ -13,8 +13,6 @@ from math import ceil
 from pathlib import Path
 from typing import Any, Literal
 
-import boto3
-from botocore.exceptions import ClientError
 from PIL import Image, ImageDraw
 from pydantic import BaseModel
 
@@ -98,6 +96,8 @@ class SpotBatch:
         self.bucket_id = info["metadata"]["id"]
         self.bucket = bucket
         self.worker = worker
+        import boto3
+
         self.storage_session = boto3.Session()
         self.s3 = self.storage_session.client(
             "s3",
@@ -267,6 +267,8 @@ def wait_for_jobs(jobs: dict[str, str], interval: int = 15) -> dict[str, str]:
 
 def read_object(s3: Any, bucket: str, key: str) -> bytes | None:
     """Read a bucket object, returning None for a missing key."""
+    from botocore.exceptions import ClientError
+
     try:
         response = s3.get_object(Bucket=bucket, Key=key)
     except ClientError as exc:

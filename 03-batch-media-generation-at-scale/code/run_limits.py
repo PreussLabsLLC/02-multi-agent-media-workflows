@@ -9,7 +9,6 @@ from datetime import UTC, datetime
 from pathlib import Path
 from typing import Any
 
-from botocore.exceptions import ClientError
 from pydantic_ai import Agent
 
 from batch_costs import (
@@ -131,6 +130,8 @@ def reserve_run(
             judge_usd_per_million=price,
             worker_deadline=time.time() + limits.timeout_minutes * 60,
         )
+        from botocore.exceptions import ClientError
+
         # Only one notebook can claim the bucket prefix and its ready/decision files.
         try:
             batch.s3.put_object(

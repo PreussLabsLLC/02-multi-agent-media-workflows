@@ -18,6 +18,10 @@ The lessons build on the CLI and bucket from [1.4](../01-consistent-media-genera
   <img src="../images/diagram-batch-scale.png" alt="Records fan out to Spot GPU workers that save progress after each record. An interrupted worker returns its records to the queue. Each result is written once to object storage, with a cost report. An interrupted run resumes and skips records that are already done" width="100%">
 </p>
 
+## Run locally on Apple Silicon
+
+Start with the [local setup and recovery checks](LOCAL.md). The [four local lessons](code/nb-local-lessons.ipynb) and [200-order homework](code/nb-local-homework.ipynb) default to mock execution. Live local runs use the cached SANA model, one MPS worker and the Module 2 Ollama judge.
+
 ## Run from your own Nebius account
 
 Run JupyterLab on your laptop as in Module 2. Your local Nebius CLI selects the project that runs the GPU Jobs. Your storage credentials let the notebook read the pictures in that project’s bucket. Lessons 3.3 and 3.4 also use Token Factory to judge the pictures.

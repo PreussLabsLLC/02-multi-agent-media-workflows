@@ -21,9 +21,9 @@ PORT = 8001
 pipe = None
 
 
-def load_model():
+def load_model(model=MODEL):
     global pipe
-    pipeline = SanaPipeline.from_pretrained(MODEL, dtype=torch.float16, local_files_only=True)
+    pipeline = SanaPipeline.from_pretrained(model, dtype=torch.float16, local_files_only=True)
     pipeline.to(DEVICE)
     torch.mps.synchronize()
     pipe = pipeline
